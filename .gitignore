@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated data (lakhs of images; anyone can regenerate it with generate.py)
+data/
+
+# Model weights (~30 MB; share through GitHub Releases instead)
+checkpoints/
+*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.log

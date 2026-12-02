@@ -1,0 +1,13 @@
+# Install PyTorch FIRST with the command from https://pytorch.org (pick your OS + CUDA).
+# Then: pip install -r requirements.txt
+captcha
+pillow
+numpy
+opencv-python
+editdistance
+tqdm
+pytesseract        # also install the Tesseract program itself (see README)
+easyocr
+# Optional extra baselines:
+# paddlepaddle paddleocr
+# transformers sentencepiece   (for TrOCR)

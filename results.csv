@@ -1,0 +1,4 @@
+engine,accuracy,cer,ms_per_image
+crnn,0.9935,0.0013,2.96
+tesseract,0.009,0.8522,92.93
+easyocr,0.0465,0.574,22.19

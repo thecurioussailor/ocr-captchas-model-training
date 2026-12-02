@@ -1,0 +1,236 @@
+victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ source .venv/bin/activate
+python train.py --train data/train --val data/val --epochs 15 --batch-size 128 --workers 4
+Device: cuda
+Charset (36): 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+Train: 300000  Val: 10000
+Params: 7.7M
+/home/victory/captcha-ocr/captcha-ocr/train.py:93: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later
+, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first
+ value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+Traceback (most recent call last):
+  File "/home/victory/captcha-ocr/captcha-ocr/train.py", line 113, in <module>
+    main()
+  File "/home/victory/captcha-ocr/captcha-ocr/train.py", line 74, in main
+    for step, (x, y, y_len, _) in enumerate(train_dl, 1):patched
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ python benchmark.py --test data/test --engines crnn,tesseract,easyocr --limit 2000
+cp results.csv /mnt/c/Users/victory/captcha-backup/
+Test images: 2000   charset: 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+  crnn       acc 0.9935   CER 0.0013   3.0 ms/img
+  tesseract  acc 0.0090   CER 0.8522   92.9 ms/img
+Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+  easyocr    acc 0.0465   CER 0.5740   22.2 ms/img
+
+| Engine | Accuracy | CER | ms/img |
+|---|---|---|---|
+| crnn | 99.35% | 0.0013 | 2.96 |
+| easyocr | 4.65% | 0.5740 | 22.19 |
+| tesseract | 0.90% | 0.8522 | 92.93 |
+
+Saved results.csvpatched
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ python benchmark.py --test data/test --engines crnn,tesseract,easyocr --limit 2000
+cp results.csv /mnt/c/Users/victory/captcha-backup/
+Test images: 2000   charset: 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+  crnn       acc 0.9935   CER 0.0013   3.0 ms/img
+  tesseract  acc 0.0090   CER 0.8522   92.9 ms/img
+Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+  easyocr    acc 0.0465   CER 0.5740   22.2 ms/img
+
+| Engine | Accuracy | CER | ms/img |
+|---|---|---|---|
+| crnn | 99.35% | 0.0013 | 2.96 |
+| easyocr | 4.65% | 0.5740 | 22.19 |
+| tesseract | 0.90% | 0.8522 | 92.93 |
+
+Saved results.csvpatched
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ python benchmark.py --test data/test --engines crnn,tesseract,easyocr --limit 2000
+cp results.csv /mnt/c/Users/victory/captcha-backup/
+Test images: 2000   charset: 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+  crnn       acc 0.9935   CER 0.0013   3.0 ms/img
+  tesseract  acc 0.0090   CER 0.8522   92.9 ms/img
+Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+  easyocr    acc 0.0465   CER 0.5740   22.2 ms/img
+
+| Engine | Accuracy | CER | ms/img |
+|---|---|---|---|
+| crnn | 99.35% | 0.0013 | 2.96 |
+| easyocr | 4.65% | 0.5740 | 22.19 |
+| tesseract | 0.90% | 0.8522 | 92.93 |
+
+Saved results.csvpatched
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ python benchmark.py --test data/test --engines crnn,tesseract,easyocr --limit 2000
+cp results.csv /mnt/c/Users/victory/captcha-backup/
+Test images: 2000   charset: 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+  crnn       acc 0.9935   CER 0.0013   3.0 ms/img
+  tesseract  acc 0.0090   CER 0.8522   92.9 ms/img
+Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+  easyocr    acc 0.0465   CER 0.5740   22.2 ms/img
+
+| Engine | Accuracy | CER | ms/img |
+|---|---|---|---|
+| crnn | 99.35% | 0.0013 | 2.96 |
+| easyocr | 4.65% | 0.5740 | 22.19 |
+| tesseract | 0.90% | 0.8522 | 92.93 |
+
+Saved results.csvpatched
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ python benchmark.py --test data/test --engines crnn,tesseract,easyocr --limit 2000
+cp results.csv /mnt/c/Users/victory/captcha-backup/
+Test images: 2000   charset: 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+  crnn       acc 0.9935   CER 0.0013   3.0 ms/img
+  tesseract  acc 0.0090   CER 0.8522   92.9 ms/img
+Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+  easyocr    acc 0.0465   CER 0.5740   22.2 ms/img
+
+| Engine | Accuracy | CER | ms/img |
+|---|---|---|---|
+| crnn | 99.35% | 0.0013 | 2.96 |
+| easyocr | 4.65% | 0.5740 | 22.19 |
+| tesseract | 0.90% | 0.8522 | 92.93 |
+
+Saved results.csvpatched
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ python benchmark.py --test data/test --engines crnn,tesseract,easyocr --limit 2000
+cp results.csv /mnt/c/Users/victory/captcha-backup/
+Test images: 2000   charset: 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+  crnn       acc 0.9935   CER 0.0013   3.0 ms/img
+  tesseract  acc 0.0090   CER 0.8522   92.9 ms/img
+Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+  easyocr    acc 0.0465   CER 0.5740   22.2 ms/img
+
+| Engine | Accuracy | CER | ms/img |
+|---|---|---|---|
+| crnn | 99.35% | 0.0013 | 2.96 |
+| easyocr | 4.65% | 0.5740 | 22.19 |
+| tesseract | 0.90% | 0.8522 | 92.93 |
+
+Saved results.csvpatched
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ python benchmark.py --test data/test --engines crnn,tesseract,easyocr --limit 2000
+cp results.csv /mnt/c/Users/victory/captcha-backup/
+Test images: 2000   charset: 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+  crnn       acc 0.9935   CER 0.0013   3.0 ms/img
+  tesseract  acc 0.0090   CER 0.8522   92.9 ms/img
+Downloading detection model, please wait. This may take several minutes depending upon your network connection.
+Downloading recognition model, please wait. This may take several minutes depending upon your network connection.
+  easyocr    acc 0.0465   CER 0.5740   22.2 ms/img
+
+| Engine | Accuracy | CER | ms/img |
+|---|---|---|---|
+| crnn | 99.35% | 0.0013 | 2.96 |
+| easyocr | 4.65% | 0.5740 | 22.19 |
+| tesseract | 0.90% | 0.8522 | 92.93 |
+
+Saved results.csv
+  File "/home/victory/captcha-ocr/captcha-ocr/.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 725, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "/home/victory/captcha-ocr/captcha-ocr/.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1531, in _next_data
+    return self._process_data(data, worker_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/victory/captcha-ocr/captcha-ocr/.venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py", line 1569, in _process_data
+    data.reraise()
+  File "/home/victory/captcha-ocr/captcha-ocr/.venv/lib/python3.12/site-packages/torch/_utils.py", line 804, in reraise
+    raise exception
+PIL.UnidentifiedImageError: Caught UnidentifiedImageError in DataLoader worker process 3.
+Original Traceback (most recent call last):
+  File "/home/victory/captcha-ocr/captcha-ocr/.venv/lib/python3.12/site-packages/torch/utils/data/_utils/worker.py", line 375, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/victory/captcha-ocr/captcha-ocr/.venv/lib/python3.12/site-packages/torch/utils/data/_utils/fetch.py", line 54, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "/home/victory/captcha-ocr/captcha-ocr/common.py", line 67, in __getitem__
+    with Image.open(path) as img:
+         ^^^^^^^^^^^^^^^^
+  File "/home/victory/captcha-ocr/captcha-ocr/.venv/lib/python3.12/site-packages/PIL/Image.py", line 3730, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file 'data/train/images/0001/0018715.png'
+
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ python generate.py --out data/train --n 300000
+python generate.py --out data/val   --n 10000 --seed 2
+python generate.py --out data/test  --n 5000  --seed 3
+300000/300000 images
+Done. Labels written to data/train/labels.csv
+10000/10000 images
+Done. Labels written to data/val/labels.csv
+5000/5000 images
+Done. Labels written to data/test/labels.csv
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ sudo apt install -y tmux
+[sudo] password for victory:
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+tmux is already the newest version (3.4-1ubuntu0.2).
+tmux set to manually installed.
+The following packages were automatically installed and are no longer required:
+  dmtracedump etc1tool f2fs-tools fonts-liberation2 graphviz hprof-conv libann0 libcdt5 libcgraph6 libgts-0.7-5t64 libgts-bin libgvc6 libgvpr2 libice-dev
+  liblab-gamut1 libllvm19 libltdl7 libpathplan4 libpthread-stubs0-dev libsm-dev libusb-1.0-0 libx11-dev libxau-dev libxcb1-dev libxdmcp-dev libxt-dev
+  openjdk-17-jdk-headless openjdk-17-jre-headless sqlite3 x11proto-dev xorg-sgml-doctools xtrans-dev
+Use 'sudo apt autoremove' to remove them.
+0 upgraded, 0 newly installed, 0 to remove and 182 not upgraded.
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ tmux new -s train
+duplicate session: train
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ source .venv/bin/activate
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ python train.py --train data/train --val data/val --epochs 15 --batch-size 128 --workers 4
+Device: cuda
+Charset (36): 0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+Train: 300000  Val: 10000
+Params: 7.7M
+/home/victory/captcha-ocr/captcha-ocr/train.py:93: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later
+, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first
+ value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sched.step()
+Epoch 1/15  loss 2.2869  val_acc 0.9330  val_CER 0.0139  (747s)^[[A
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+  saved new best (0.9330)
+Epoch 2/15  loss 0.0274  val_acc 0.9569  val_CER 0.0089  (747s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+  saved new best (0.9569)
+Epoch 3/15  loss 0.0217  val_acc 0.9625  val_CER 0.0077  (746s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 35A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+  saved new best (0.9625)
+Epoch 4/15  loss 0.0165  val_acc 0.9459  val_CER 0.0111  (745s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+Epoch 5/15  loss 0.0131  val_acc 0.9800  val_CER 0.0041  (747s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+  saved new best (0.9800)
+Epoch 6/15  loss 0.0118  val_acc 0.9864  val_CER 0.0027  (745s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+  saved new best (0.9864)
+Epoch 7/15  loss 0.0083  val_acc 0.9793  val_CER 0.0042  (883s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+Epoch 8/15  loss 0.0065  val_acc 0.9853  val_CER 0.0030  (993s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+Epoch 9/15  loss 0.0047  val_acc 0.9892  val_CER 0.0022  (779s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+  saved new best (0.9892)
+Epoch 10/15  loss 0.0033  val_acc 0.9939  val_CER 0.0012  (739s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+  saved new best (0.9939)
+Epoch 11/15  loss 0.0024  val_acc 0.9950  val_CER 0.0010  (743s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+  saved new best (0.9950)
+Epoch 12/15  loss 0.0013  val_acc 0.9953  val_CER 0.0009  (737s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+  saved new best (0.9953)
+Epoch 13/15  loss 0.0006  val_acc 0.9964  val_CER 0.0007  (735s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+  saved new best (0.9964)
+Epoch 14/15  loss 0.0003  val_acc 0.9963  val_CER 0.0008  (733s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+Epoch 15/15  loss 0.0001  val_acc 0.9964  val_CER 0.0007  (734s)
+  samples (pred | true): HS2IN|HS2IN, 14EN|14EN, 55A6|55A6, FVIN4G|FVIN4G, 3C67W|3C67W
+Best val accuracy: 0.9964
+(.venv) victory@DESKTOP-UHKF956:~/captcha-ocr/captcha-ocr$ tmux capture-pane -pS - > train_log.txt
+
