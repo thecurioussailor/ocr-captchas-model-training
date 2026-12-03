@@ -49,11 +49,6 @@ python generate.py --out data/val   --n 2000 --seed 2
 python generate.py --out data/test  --n 2000 --seed 3
 ```
 Open a few images in `data/train/images/0000/` and compare them with `labels.csv`.
-
-**When you get Harish's samples:** change the generator to match them (length, character
-set, size, fonts). The closer the synthetic data looks to the real CAPTCHAs, the better
-the model works on them. Keep the real labelled samples as your **final test set**.
-
 ---
 
 ## Step 3 — Baseline: how do off-the-shelf OCR tools do? (Mac)
